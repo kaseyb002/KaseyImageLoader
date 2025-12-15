@@ -1,22 +1,33 @@
 // swift-tools-version: 6.2
-// The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
 
 let package = Package(
     name: "KaseyImageLoader",
+    platforms: [
+        .iOS(.v17),
+        .macOS(.v10_15),
+        .tvOS(.v13),
+        .watchOS(.v6),
+    ],
     products: [
-        // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(
             name: "KaseyImageLoader",
             targets: ["KaseyImageLoader"]
         ),
     ],
+    dependencies: [
+        .package(url: "https://github.com/kaseyb002/KaseyExtensions", branch: "main"),
+        .package(url: "https://github.com/kean/Nuke", branch: "main"),
+    ],
     targets: [
-        // Targets are the basic building blocks of a package, defining a module or a test suite.
-        // Targets can depend on other targets in this package and products from dependencies.
         .target(
-            name: "KaseyImageLoader"
+            name: "KaseyImageLoader",
+            dependencies: [
+                .product(name: "KaseyExtensions", package: "KaseyExtensions"),
+                .product(name: "Nuke", package: "Nuke"),
+                .product(name: "NukeUI", package: "Nuke"),
+            ],
         ),
         .testTarget(
             name: "KaseyImageLoaderTests",

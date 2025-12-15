@@ -1,0 +1,24 @@
+{
+  "originHash" : "05c9b04ed1b24d2e029489d5e3975b7d6a6beb4a4c251c156639b9b3249847da",
+  "pins" : [
+    {
+      "identity" : "kaseyextensions",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/kaseyb002/KaseyExtensions",
+      "state" : {
+        "branch" : "main",
+        "revision" : "d3f84906cdf804b543afd9cf065dce6dd33b4ff6"
+      }
+    },
+    {
+      "identity" : "nuke",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/kean/Nuke",
+      "state" : {
+        "branch" : "main",
+        "revision" : "88849b71eda654a2f4326801d96cc3b01d0d7efa"
+      }
+    }
+  ],
+  "version" : 3
+}
